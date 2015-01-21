@@ -19,6 +19,7 @@ Welcome to the tCalendar wiki!
 > an array of agenda that must satisfy the basic agenda format
 ```javascript
 {
+    id:"", //an unique identity for the given entry of agenda, can be either string or number
     startDate: '', //string or date object representing the starting datetime of the agenda
     endDate: '', //string or date object representing the ending datetime of the agenda
     allDay: '', //true|false denotes whether this is a full day agenda or not
