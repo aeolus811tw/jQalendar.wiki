@@ -28,7 +28,8 @@ Welcome to the tCalendar wiki!
         format:{ ... }
     },
     color: '', //the color of the agenda to be used when displaying on the calendar, any valid css color will do
-    calendar: '' //the calendar group this agenda belongs to,
+    calendar: '', //the calendar group this agenda belongs to,
+    description: '', //the description of this agenda
     ext: {...} //extended key and value pair of the extra data to be attached to the calendar
 }
 ```
