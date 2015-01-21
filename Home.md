@@ -9,8 +9,28 @@ Welcome to the tCalendar wiki!
 > * Firefox
 
 #Attributes:
-> * 
-> * 
+##date
+> a value that can be set upon initialization or through option setting function of the jQuery UI widget factory. It denotes the current date of the calendar.
+
+##mode
+> mode denoting value for the calendar. valid values are (y/m/w/d/a) which are Year, Month, Week, Day and Agenda List respectively. Only one value permitted at any given time.
+
+##agenda
+> an array of agenda that must satisfy the basic agenda format
+
+    {
+        **startDate**: <string or date object representing the starting datetime of the agenda>,
+        **endDate**: <string or date object representing the ending datetime of the agenda>,
+        **allDay**: <true/false denotes whether this is a full day agenda or not>,
+        **repeat**: {
+            **enabled**: <true/false> to enable or disable the repetition format>,
+            **format**:{ ... }
+        },
+        **color**: <the color of the agenda to be used when displaying on the calendar>,
+        **calendar**: <the calendar group this agenda belongs to>,
+        **ext**: {...} //extended key and value pair of the extra data to be attached to the calendar
+    }
+
 #Events:
 
 #Example:
