@@ -1,5 +1,4 @@
 Welcome to the tCalendar wiki!
-
 #Requirements:
 > * jQuery v1.6 and up
 > * jQuery UI v 1.10.x and up
@@ -67,7 +66,7 @@ Welcome to the tCalendar wiki!
 > this event will be a callback that consist of event, source dom object and agenda data of the agenda that the mouse has just exited
 
 ##agendaTooltip (src, agendaData)
->this event is called once per creation of individual agenda to attach a tooltip onto the agenda through a third party library, the src will be the DOM object to attach tooltip onto
+>this event is called once per creation of individual agenda to attach a tooltip onto the agenda through a third party library, the src will be the DOM object to attach tooltip onto. It is recommended to use any tooltip library developer desired to create tooltips (e.g. qtip)
 
 #Example:
 
