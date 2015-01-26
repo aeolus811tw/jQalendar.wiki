@@ -49,6 +49,12 @@ Welcome to the tCalendar wiki!
 ##datefix()
 > fixes date rendering error of the calendar UI
 
+##next()
+> triggers action of next on the calendar, regardless of the view
+
+##prev()
+> triggers action of previous on the calendar, regardless of the view
+
 ##addAgenda(agenda)
 > adds an agenda to the calendar. Must adhere to the agenda format or errors will be thrown
 
