@@ -34,7 +34,33 @@ Welcome to the tCalendar wiki!
 }
 ```
 
+#Method:
+##refresh()
+> refreshes the data displayed on the calendar
+
+##gridfix()
+> fixes layout irregularity of the calendar UI
+
+##dimensionfix()
+> fixes size rendering issue of the calendar UI
+
+##datefix()
+> fixes date rendering error of the calendar UI
+
+##addAgenda(agenda)
+> adds an agenda to the calendar. Must adhere to the agenda format or errors will be thrown
+
+##getAgendaById(id)
+> retrieves an agenda by it's id. return will be undefined if id does not already exist
+
+##updateAgendaById(id, agenda)
+> updates an agenda by it's id and return the updated agenda. if the id is not found nothing will be returned.
+
 #Events:
+##agendaClick (event, src, agendaData)
+
+> this event will be a callback that consist of event, source dom object and agenda data of the agenda that was clicked
+
 
 #Example:
 
