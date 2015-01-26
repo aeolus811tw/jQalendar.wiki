@@ -58,9 +58,16 @@ Welcome to the tCalendar wiki!
 
 #Events:
 ##agendaClick (event, src, agendaData)
-
 > this event will be a callback that consist of event, source dom object and agenda data of the agenda that was clicked
 
+##agendaMouseEnter (event, src, agendaData)
+> this event will be a callback that consist of event, source dom object and agenda data of the agenda that the mouse has just entered
+
+##agendaMouseExit (event, src, agendaData)
+> this event will be a callback that consist of event, source dom object and agenda data of the agenda that the mouse has just exited
+
+##agendaTooltip (src, agendaData)
+>this event is called once per creation of individual agenda to attach a tooltip onto the agenda through a third party library, the src will be the DOM object to attach tooltip onto
 
 #Example:
 
