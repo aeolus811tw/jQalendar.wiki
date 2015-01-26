@@ -8,6 +8,9 @@ Welcome to the tCalendar wiki!
 > * Firefox
 
 #Attributes:
+##debug
+> a flag that is by default false but can be set to true to enable debug print in the console
+
 ##date
 > a value that can be set upon initialization or through option setting function of the jQuery UI widget factory. It denotes the current date of the calendar.
 
