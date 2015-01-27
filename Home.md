@@ -6,6 +6,7 @@ Welcome to the tCalendar wiki!
 #Verified Supported Browsers:
 > * Chrome
 > * Firefox
+> * Safari
 
 #Attributes:
 ##debug
