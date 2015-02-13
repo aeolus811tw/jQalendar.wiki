@@ -1,4 +1,7 @@
 Welcome to the tCalendar wiki!
+
+![With JQuery UI deep purple roller theme](http://i57.tinypic.com/2jdqic0.png)
+
 #Requirements:
 > * jQuery v1.6 and up
 > * jQuery UI v 1.10.x and up
@@ -66,6 +69,12 @@ Welcome to the tCalendar wiki!
 > updates an agenda by it's id and return the updated agenda. if the id is not found nothing will be returned.
 
 #Events:
+##prev (event)
+> this is a callback that will be triggered when previous action is triggered on the calendar
+
+##next (event)
+> this is a callback that will be triggered when next action is triggered on the calendar
+
 ##agendaClick (event, src, agendaData)
 > this event will be a callback that consist of event, source dom object and agenda data of the agenda that was clicked
 
@@ -76,7 +85,25 @@ Welcome to the tCalendar wiki!
 > this event will be a callback that consist of event, source dom object and agenda data of the agenda that the mouse has just exited
 
 ##agendaTooltip (src, agendaData)
->this event is called once per creation of individual agenda to attach a tooltip onto the agenda through a third party library, the src will be the DOM object to attach tooltip onto. It is recommended to use any tooltip library developer desired to create tooltips (e.g. qtip)
+> this event is called once per creation of individual agenda to attach a tooltip onto the agenda through a third party library, the src will be the DOM object to attach tooltip onto. It is recommended to use any tooltip library developer desired to create tooltips (e.g. qtip2)
+> * it is not recommended to use qtip since it actually alters parent container size
+
+##today (event, todayDate)
+> this event will be a callback that gets fired when a change date to today action has been triggered. Every act of changing date via datepicker will resulting in this event being fired. The value supplied in the arguments will be the event object and today's date.
+
+##modeChanged (event, mode_value)
+> this event will be a callback that gets fired when a mode change has occurred. The value supplied in the arguments will be the event object and the mode values (y, m, w, d, a)
+
+##agendaAdded (event, agendaData)
+> this event will be a callback that gets fired when an agenda has been added. The value supplied in the arguments will be the event object and the agenda data of the agenda that was added.
 
 #Example:
 
+**to start a calendar with debug mode:
+```javascript
+$("#inventory-tool-calendar").tcalendar({debug: true});
+```
+**to start a calendar with some event callback:
+```javascript
+$("#inventory-tool-calendar").tcalendar({debug: true, agendaClick : function(e, agendaData){}})
+```
