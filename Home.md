@@ -68,6 +68,12 @@ Welcome to the tCalendar wiki!
 ##updateAgendaById(id, agenda)
 > updates an agenda by it's id and return the updated agenda. if the id is not found nothing will be returned.
 
+##startDate()
+> get the start date defined by the current view mode of the calendar
+
+##endDate()
+> get the end date defined by the current view mode of the calendar
+
 #Events:
 ##prev (event)
 > this is a callback that will be triggered when previous action is triggered on the calendar
