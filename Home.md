@@ -59,6 +59,12 @@ Welcome to the tCalendar wiki!
 ##prev()
 > triggers action of previous on the calendar, regardless of the view
 
+##removeAgendaById(id)
+> removes an agenda from the list by the id
+
+##resetAgenda()
+> removes all agenda
+
 ##addAgenda(agenda)
 > adds an agenda to the calendar. Must adhere to the agenda format or errors will be thrown
 
