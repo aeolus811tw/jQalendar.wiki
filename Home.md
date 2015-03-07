@@ -109,6 +109,9 @@ Welcome to the tCalendar wiki!
 ##agendaAdded (event, agendaData)
 > this event will be a callback that gets fired when an agenda has been added. The value supplied in the arguments will be the event object and the agenda data of the agenda that was added.
 
+##cellClick (event, src, startDate, endDate, allDay)
+> this event will be a callback that gets fired when an empty cell is being clicked. The value supplied in the arguments will be the event object, the object that was clicked on, startDate, endDate and allDay flag.
+
 #Example:
 
 **to start a calendar with debug mode:
